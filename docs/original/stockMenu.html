@@ -1,0 +1,563 @@
+<div class="help-api-left"> <div> <ul class="am-tree am-tree-folder-select" role="tree" id="jq-api-tree" style="overflow:initial"> <li class="am-tree-branch am-hide" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder"></span>
+        <span class="am-tree-label"></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li>
+  <li class="am-tree-item am-hide" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item"></span>
+      <span class="am-tree-label"></span>
+    </button>
+  </li> <li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="aboutData" href="#name:aboutData">关于聚宽数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a data-name="Stock" href="#name:Stock">股票数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children am-tree-folder-select" role="group"> <li class="am-tree-branch am-hide" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder"></span>
+        <span class="am-tree-label"></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li>
+  <li class="am-tree-item am-hide" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item"></span>
+      <span class="am-tree-label"></span>
+    </button>
+  </li> <li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true" id="first" aria-labelledby="first-label">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label" id="first-label"><a href="#获取股票数据">获取股票数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#获取股票概况">获取股票概况</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取单支股票数据">获取单支股票数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取所有股票数据">获取所有股票数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#判断股票是否是ST">判断股票是否是ST</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取股票的融资融券信息">获取股票的融资融券信息</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#股票分类信息">股票分类信息</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取指数成份股">获取指数成份股</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取行业、概念成份股">获取行业、概念成份股</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#查询股票所属行业">查询股票所属行业</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取行情数据">获取行情数据</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#获取融资融券标的列表">获取融资融券标的列表</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取融资标的列表">获取融资标的列表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取融券标的列表">获取融券标的列表</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取融资融券汇总数据">获取融资融券汇总数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取股票资金流向数据">获取股票资金流向数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#获取龙虎榜数据">获取龙虎榜数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#上市公司分红送股（除权除息）数据">上市公司分红送股（除权除息）数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#沪深市场每日成交概况">沪深市场每日成交概况</a></span>
+    </button>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#市场通（沪港通深港通和港股通）">市场通（沪港通，深港通和港股通）</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#合格证券变动记录">合格证券变动记录</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#市场通交易日历">市场通交易日历</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#市场通十大成交活跃股">市场通十大成交活跃股</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#市场通成交与额度信息">市场通成交与额度信息</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#市场通汇率">市场通汇率</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#沪深港通持股数据">沪深港通持股数据</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#上市公司概况">上市公司概况</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#上市公司基本信息">上市公司基本信息</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#上市公司状态变动">上市公司状态变动</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#股票上市信息">股票上市信息</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#股票简称变更情况">股票简称变更情况</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#上市公司员工情况">上市公司员工情况</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#上市公司股东和股本信息">上市公司股东和股本信息</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#十大股东">十大股东</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#十大流通股东">十大流通股东</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#股东股份质押">股东股份质押</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#股东股份冻结">股东股份冻结</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#股东户数">股东户数</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#大股东增减持">大股东增减持</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#受限股份上市公告日期">受限股份上市公告日期</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#受限股份实际解禁日期">受限股份实际解禁日期</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#上市公司股本变动">上市公司股本变动</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#获取单季度年度财务数据">获取单季度/年度财务数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#财务数据列表">财务数据列表</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#市值数据">市值数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#资产负债数据">资产负债数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#现金流数据">现金流数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#利润数据">利润数据</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#财务指标数据">财务指标数据</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch am-tree-open" data-template="treebranch" role="treeitem" aria-expanded="true">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"></span>
+        <span class="am-tree-label"><a href="#获取报告期财务数据">获取报告期财务数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#审计意见新上线数据">审计意见(新上线数据)</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#定期报告预约披露时间表新上线数据">定期报告预约披露时间表(新上线数据)</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#业绩预告">业绩预告</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#业绩快报新上线数据">业绩快报(新上线数据)</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#合并利润表">合并利润表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#母公司利润表">母公司利润表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#合并现金流量表">合并现金流量表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#母公司现金流量表">母公司现金流量表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#合并资产负债表">合并资产负债表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#母公司资产负债表">母公司资产负债表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#金融类合并利润表">金融类合并利润表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#金融类母公司利润表">金融类母公司利润表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#金融类合并现金流量表">金融类合并现金流量表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#金融类母公司现金流量表">金融类母公司现金流量表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#金融类合并资产负债表">金融类合并资产负债表</a></span>
+    </button>
+  </li><li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#金融类母公司资产负债表">金融类母公司资产负债表</a></span>
+    </button>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="plateData" href="#name:plateData">行业概念数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="index" href="#name:index">指数数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="macroData" href="#name:macroData">宏观经济数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="Future" href="#name:Future">期货数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="Option" href="#name:Option">期权数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="fund" href="#name:fund">场内基金数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="OTCfund" href="#name:OTCfund">场外基金数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="technicalanalysis" href="#name:technicalanalysis">技术分析指标</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="Alpha101" href="#name:Alpha101">Alphas101</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="Alpha191" href="#name:Alpha191">Alphas191</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="factor_values" href="#name:factor_values">聚宽因子库</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="Public" href="#name:Public">舆情数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li><li class="am-tree-branch" data-template="treebranch" role="treeitem" aria-expanded="false">
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right"><span class="am-sr-only">Open</span></button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder am-icon-plus-square-o"></span>
+        <span class="am-tree-label"><a data-name="bond" href="#name:bond">债券数据</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert"><span class="doc-loading"></span></div>
+  </li></ul> </div> </div>

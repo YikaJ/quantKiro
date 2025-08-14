@@ -1,0 +1,190 @@
+{
+  "data": {
+    "currPage": 1,
+    "list": [
+      {
+        "helpDocId": "4a36940ac6c877a8f86e72c7cee41060",
+        "moduleName": "Stock",
+        "title": "获取龙虎榜数据",
+        "content": "数**\n\n- stock_list: 一个^^hl(股票)代码的 list。 当值为 None 时， 返回指定日期的所有^^hl(股票)。\n- start_date:开始日期\n- end_date: 结束日期\n- count: 交易日数量， 可以与 end_date 同时使用， 表示获取 end_da...",
+        "section": "5",
+        "fSection": "0",
+        "highlightTitle": "获取^^hl(龙虎)^^hl(榜)数据"
+      },
+      {
+        "helpDocId": "e9784942e668ee4248fd7e87d2c27009",
+        "moduleName": "Future",
+        "title": "获取期货龙虎榜数据",
+        "content": "```python\nfrom jqdata import finance\nfinance.run_query(query(finance.FUT_MEMBER_POSITION_RANK).filter(finance.FUT_MEMBER...",
+        "section": "1.3.1",
+        "fSection": "1.3",
+        "highlightTitle": "获取期货^^hl(龙虎)^^hl(榜)数据"
+      },
+      {
+        "helpDocId": "16b0f3017307673da3ba7c964d2ce3bd",
+        "moduleName": "Stock",
+        "title": "查询股票所属行业",
+        "content": "\n\n返回结果是一个dict，key是传入的^^hl(股票)代码\n\n**示例**\n\n```python\n#获取贵州茅台(\"600519.XSHG\")的所属行业数据\nd = get_industry(\"600519.XSHG\",date=\"2018-06-01\")\nprint(d)\n\n{'600519.XSHG': {'sw_l1': {'industry_code': '801120', 'industry_name': '食品饮料I'}, 'sw_l2': {'industry_code': '801123', 'industry_name': '饮料制造II'}, 'sw_l3': {'industry_code'...",
+        "section": "1.2.3",
+        "fSection": "1.2",
+        "highlightTitle": "查询^^hl(股票)所属行业"
+      },
+      {
+        "helpDocId": "83e382d81e9d5ed6b87d0b6a12ca33b8",
+        "moduleName": "Stock",
+        "title": "获取股票资金流向数据",
+        "content": "获取一只或者多只^^hl(股票)在一个时间段内的资金流向数据\n\n**调用方...",
+        "section": "4",
+        "fSection": "0",
+        "highlightTitle": "获取^^hl(股票)资金流向数据"
+      },
+      {
+        "helpDocId": "540f04659c7fa924c3b0ee5657eb453e",
+        "moduleName": "macroData",
+        "title": "股票市场统计表（年度）",
+        "content": "_company | ^^hl(股票)发行量 | 数字 | | |\n| stock_num | 上市^^hl(股票)数目 | 数字 | | |\n| a_stock_num | A股^^hl(股票)数目 | 数字 | | |\n| b_stock_num | B股^^hl(股票)只数 | 数字 | | |\n| total_share | ^^hl(股票)总发行股本 | 数字 | 亿元 | |\n| a_total_share ...",
+        "section": "1.7.12",
+        "fSection": "1.7",
+        "highlightTitle": "^^hl(股票)市场统计表（年度）"
+      },
+      {
+        "helpDocId": "6bee0ebc0a09e7de794119961df10c75",
+        "moduleName": "macroData",
+        "title": "股票发行量和筹资额（年度）",
+        "content": "d_issued | ^^hl(股票)发行量 | 数字 | | |\n| a_shared_issued | A股发行量 | 数字 | | |\n| hn_shared_issued | H股,N股发行量 | 数字 | | |\n| b_shared_issued | B股发行量 | 数字 | | |\n| stk_financing_amount | ^^hl(股票)筹资额 | 数字 | | |\n| a_stk_financing_amou...",
+        "section": "1.7.11",
+        "fSection": "1.7",
+        "highlightTitle": "^^hl(股票)发行量和筹资额（年度）"
+      },
+      {
+        "helpDocId": "0854b5cb3a4f8caec3cf05a5c52a987a",
+        "moduleName": "Stock",
+        "title": "股票简称变更情况",
+        "content": "\n```\n\n获取在A股市场和B股市场上市的^^hl(股票)简称的变更情况\n\n**参数：**\n\n- **query(finance.STK_NAME_HISTORY)**：表示从finance.STK_NAME_HISTORY这张表中查询^^hl(股票)简称的变更情况，还可以指定所要查询的字段名，格式如下：query(库名.表名.字段名1，库名.表名.字段名2），多个字段用英文逗号进行分隔；...",
+        "section": "10.4",
+        "fSection": "10",
+        "highlightTitle": "^^hl(股票)简称变更情况"
+      },
+      {
+        "helpDocId": "c559f2281a78df0f10b6b75df528cbb0",
+        "moduleName": "Stock",
+        "title": "股票上市信息",
+        "content": "finance.STK_LIST**：代表^^hl(股票)上市信息表，收录了沪深A股的上市信息，包含上市日期、交易所、发行价格、初始上市数量等，表结构和字段信息如下：\n\n| 字段名称 | 中文名称 | 字段类型 | 备注\/示例 |\n| ------------ | ------------ | ------------- | --------- |\n| code | 证券代码 | varchar(12) | |\n| name | 证券简称 | varchar(40) | |\n| short_name | 拼音简称 | varchar(20) | |\n| category | 证券类别 | varchar(4) | A\/B |\n| exchange | 交易所 | varchar(12) | ...",
+        "section": "10.3",
+        "fSection": "10",
+        "highlightTitle": "^^hl(股票)上市信息"
+      },
+      {
+        "helpDocId": "6ec5eb674b8302806ea12eb44eae0679",
+        "moduleName": "Stock",
+        "title": "获取股票的融资融券信息",
+        "content": "获取一只或者多只^^hl(股票)在一个时间段内的融资融券信息\n\n**调用方...",
+        "section": "1.1.4",
+        "fSection": "1.1",
+        "highlightTitle": "获取^^hl(股票)的融资融券信息"
+      },
+      {
+        "helpDocId": "2b3d2b8b977471c344f23468bea7b14a",
+        "moduleName": "Stock",
+        "title": "判断股票是否是ST",
+        "content": "得到多只^^hl(股票)在一段时间是否是ST\n\n**调用方法**\n...",
+        "section": "1.1.3",
+        "fSection": "1.1",
+        "highlightTitle": "判断^^hl(股票)是否是ST"
+      },
+      {
+        "helpDocId": "c2380f2db7e8a6501861497a9be72636",
+        "moduleName": "Stock",
+        "title": "获取所有股票数据",
+        "content": "获取平台支持的所有^^hl(股票)数据\n\n**调用方法**\n\n```pyth...",
+        "section": "1.1.2",
+        "fSection": "1.1",
+        "highlightTitle": "获取所有^^hl(股票)数据"
+      },
+      {
+        "helpDocId": "4d16013874d4947f5018410800bda4ad",
+        "moduleName": "Stock",
+        "title": "获取单支股票数据",
+        "content": "获取单支^^hl(股票)的信息\n\n**调用方法**\n\n```pyt...",
+        "section": "1.1.1",
+        "fSection": "1.1",
+        "highlightTitle": "获取单支^^hl(股票)数据"
+      },
+      {
+        "helpDocId": "72881f7fbf2f6205e60034874f4f526a",
+        "moduleName": "Stock",
+        "title": "获取股票概况",
+        "content": "包含^^hl(股票)的上市时间、退市时间、代码、名称、是否是S...",
+        "section": "1.1",
+        "fSection": "1",
+        "highlightTitle": "获取^^hl(股票)概况"
+      },
+      {
+        "helpDocId": "8c7c446ee1d607142edeed0e138f4ce0",
+        "moduleName": "Stock",
+        "title": "股票分类信息",
+        "content": "获取指数成份股，或者行业成份股。...",
+        "section": "1.2",
+        "fSection": "1",
+        "highlightTitle": "^^hl(股票)分类信息"
+      },
+      {
+        "helpDocId": "e601c1b375efb2daba2e075cde81fccf",
+        "moduleName": "Stock",
+        "title": "获取股票数据",
+        "content": "**注意**\n- run_query函数为了防止返回数据量过大, 我们每次最多返回条数为4000行（之前是3000行）\n- query函数的更多用法详见：[sqlalchemy.orm.query.Query对象](https:\/\/docs...",
+        "section": "1",
+        "fSection": "0",
+        "highlightTitle": "获取^^hl(股票)数据"
+      },
+      {
+        "helpDocId": "cd5e4d0a8ff5cf6971f4cb9dee52cb10",
+        "moduleName": "factor_values",
+        "title": "风格因子pro(仅本地数据jqdatasdk可用)",
+        "content": "--- |\n|btop|市净率因子|描述了^^hl(股票)估值高低不同而产生的收益差异, 即价值因子|\n|divyild|分红因子|^^hl(股票)历史和预测的股息价格比的^^hl(股票)回报差异|\n|earnqlty|盈利质量因子|^^hl(股票)收益因其收益的应计部分而产生的差异|\n|earnvar|盈利变动率因子|解释由于收益、销售额和现金流的可变性而导致的^^hl(股票)回报差异，以及分析师预测的收益与价格之比。|\n|earnyild|收益因子|描述了由盈利收益导致的收益差异|\n|financial_leverage|财务杠杆因子|描述了高杠杆^^hl(股票)与低杠杆^^hl(股票)之间的收益差异|\n|invsqlty|投资能力因子|衡量当^^hl(股票)价格过高\/过低时，公司对资产扩张\/紧缩的的倾向以及管理观点|\n|liquidty|流动性因子|解释了由^^hl(股票)相对的交易活跃度不同而产生的收益率差异|\n|lon...",
+        "section": "2.3",
+        "fSection": "2",
+        "highlightTitle": "风格因子pro(仅本地数据jqdatasdk可用)"
+      },
+      {
+        "helpDocId": "ebbf5f77c4d8fa7a48373c1c51f5a812",
+        "moduleName": "Stock",
+        "title": "定期报告预约披露时间表(新上线数据)",
+        "content": ".code==code可以指定你想要查询的^^hl(股票)代码；除此之外，还可以对表中其他字段指定筛选条件，如finance.STK_REPORT_DISCLOSURE.pub_date>='2015-01-01'，表示公告日期在2015年1月1日之后发布的数据；多个筛选条件用英文逗号分隔。\n\n- **limit(n)**：限制返回的数据条数，n指定返回条数。\n\n**返回结果：**\n\n- 返回一个 dataframe，每一行对应数据表中的一条数据， 列索引是你所查询的字段名称\n\n**注意：**\n\n1. **为了防止返回数据量过大, 我们每次最多返回4000行**\n2. 不能进行连表查询，即同时查询多张表的数据\n\n**示例：**\n\n```python\n#查询贵州茅台2019年之后的数据，限定返回条数为10条\nfrom jqdata import finance \nq=query(finance.STK_REPORT_DISCLOSURE).filter(finance.STK_REPORT_DISCLOSURE.code=='600519.XSHG',\n finance.STK_REPORT_DISCLOSURE.end_date>='2019-01-01').limit(10)\ndf=finance.run_query(q)\nprint(df)\n\n id code end_date appoint_date first_date second_date \\\n0 143825 600519.XSHG 2019-03-31 2019-04-25 None None \n1 140169 600519.XSHG 2019-06-30 2019-08-08 2019-07-18 ...",
+        "section": "13.2",
+        "fSection": "13",
+        "highlightTitle": "定期报告预约披露时间表(新上线数据)"
+      },
+      {
+        "helpDocId": "d24e62ad8a0d3af84b011176b89335a2",
+        "moduleName": "Stock",
+        "title": "审计意见(新上线数据)",
+        "content": ".code==code可以指定你想要查询的^^hl(股票)代码；除此之外，还可以对表中其他字段指定筛选条件，如finance.STK_AUDIT_OPINION.pub_date>='2015-01-01'，表示公告日期在2015年1月1日之后发布的数据；多个筛选条件用英文逗号分隔。\n\n- **limit(n)**：限制返回的数据条数，n指定返回条数。\n\n**返回结果：**\n\n- 返回一个 dataframe，每一行对应数据表中的一条数据， 列索引是你所查询的字段名称\n\n**注意：**\n\n1. **为了防止返回数据量过大, 我们每次最多返回4000行**\n2. 不能进行连表查询，即同时查询多张表的数据\n\n**示例：**\n\n```python\n#查询贵州茅台2015年之后公布的审计意见信息，限定返回条数为10条\nfrom jqdata import finance \nq=query(finance.STK_AUDIT_OPINION).filter(finance.STK_AUDIT_OPINION.code=='600519.XSHG',finance.STK_AUDIT_OPINION.pub_date>='2015-01-01').limit(10)\ndf=finance.run_query(q)\nprint(df)\n\n id code pub_date end_date report_type accounting_firm \\\n0 91458 600519.XSHG 2015-04-21 2014-12-31 0 立信会计师事务所(特殊普通合伙) \n1 91459 600519.XSHG 2015-04-21 2015-03-31 0 None \n2 91460 600519.XSHG 2015-08-28 2015-06-30 0 None \n3 91461 600519.XSHG 2015-10-23 2015-09-30 0 None \n4 91462 600519.XSHG 2016-03-24 2015-12-31 0 立信会计师事务所(特殊普通合伙) \n5 91463 600519.XSHG 2016-04-21 2016-03-31 ...",
+        "section": "13.1",
+        "fSection": "13",
+        "highlightTitle": "审计意见(新上线数据)"
+      },
+      {
+        "helpDocId": "bf91e1fdbf60dd63054f661eb6f986e3",
+        "moduleName": "Stock",
+        "title": "业绩快报(新上线数据)",
+        "content": "VARCHAR(100)||\n|code|^^hl(股票)代码|VARCHAR(12)||\n|name|^^hl(股票)简称|VARCHAR(12)||\n|pub_date|公布日期|DATE||\n|start_date|开始日期|DATE||\n|end_date|截至日期|DATE||\n|report_date|报告期|DATE||\n|report_type|报告期类型|int|\t0：本期，1：上期|\n|total_operating_revenue|营业总收入|DECIMAL(20, 4)||\n|operating_revenue|营业收入|DECIMAL(20, 4)||\n|operating_profit|营业利润|DECIMAL(20, 4)||\n|total_profit|利润总额|DECIMAL(20, 4)||\n|np_parent_company_owners|归属于母公司所有者的净利润|DECIMAL(20, 4)||\n|total_assets|总资产|DECIMAL(20, 4)||\n|equities_parent_company_owners|归属于上市公司股东的所有者权益|DECIMAL(20, 4)||\n|basic_eps|基本每股收益|DECIMAL(20, 4)||\n|weight_roe|净资产收益(加权)|DECIMAL(20, 4)|披露值|\n\n- **filter(finance.STK_PERFORMANCE_LETTERS.code==code)**：指定筛选条件，通过finance.STK_PERFORMANCE_LETTERS.code==code可以指定你想要查询的^^hl(股票)代码；除此之外，还可以对表中其他...",
+        "section": "13.4",
+        "fSection": "13",
+        "highlightTitle": "业绩快报(新上线数据)"
+      },
+      {
+        "helpDocId": "6ae944960af3a92fa0c287f6c707bde6",
+        "moduleName": "Future",
+        "title": "获取期货bar数据",
+        "content": " bar 数据， bar 的分割方式与主流^^hl(股票)软件相同， 而且支持返回当前时刻所在 bar 的数据； \n...",
+        "section": "1.2.2",
+        "fSection": "1.2",
+        "highlightTitle": "获取期货bar数据"
+      }
+    ]
+  },
+  "status": "0",
+  "code": "00000",
+  "msg": ""
+}

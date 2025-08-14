@@ -1,0 +1,447 @@
+<ul class="am-tree-branch-children am-tree-folder-select" role="group">
+  <li
+    class="am-tree-branch am-hide"
+    data-template="treebranch"
+    role="treeitem"
+    aria-expanded="false"
+  >
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right">
+        <span class="am-sr-only">Open</span>
+      </button>
+      <button class="am-tree-branch-name">
+        <span class="am-tree-icon am-tree-icon-folder"></span>
+        <span class="am-tree-label"></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group"></ul>
+    <div class="am-tree-loader am-hide" role="alert">
+      <span class="doc-loading"></span>
+    </div>
+  </li>
+  <li class="am-tree-item am-hide" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item"></span>
+      <span class="am-tree-label"></span>
+    </button>
+  </li>
+  <li
+    class="am-tree-item"
+    data-template="treeitem"
+    role="treeitem"
+    id="first"
+    aria-labelledby="first-label"
+  >
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"><a href="#API文档">API文档</a></span>
+    </button>
+  </li>
+  <li
+    class="am-tree-branch am-tree-open"
+    data-template="treebranch"
+    role="treeitem"
+    aria-expanded="true"
+  >
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right">
+        <span class="am-sr-only">Open</span>
+      </button>
+      <button class="am-tree-branch-name">
+        <span
+          class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"
+        ></span>
+        <span class="am-tree-label"><a href="#开始写策略">开始写策略</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group">
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#简单但是完整的策略">简单但是完整的策略</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#实用的策略">实用的策略</a></span
+          >
+        </button>
+      </li>
+    </ul>
+    <div class="am-tree-loader am-hide" role="alert">
+      <span class="doc-loading"></span>
+    </div>
+  </li>
+  <li
+    class="am-tree-branch am-tree-open am-tree-selected"
+    data-template="treebranch"
+    role="treeitem"
+    aria-expanded="true"
+  >
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right">
+        <span class="am-sr-only">Open</span>
+      </button>
+      <button class="am-tree-branch-name">
+        <span
+          class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"
+        ></span>
+        <span class="am-tree-label"
+          ><a href="#策略引擎介绍">策略引擎介绍</a></span
+        >
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group">
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#安全">安全</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#数据">数据</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#运行频率">运行频率</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#运行时间">运行时间</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#订单处理">订单处理</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#拆分合并与分红">拆分合并与分红</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#股息红利税的计算">股息红利税的计算</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#滑点">滑点</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#交易税费">交易税费</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#风险指标">风险指标</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#回测环境">回测环境</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#回测过程">回测过程</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#模拟盘注意事项">模拟盘注意事项</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#模拟交易和回测的差别">模拟交易和回测的差别</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#期货交割日">期货交割日</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#还券细则">还券细则</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#投资组合优化器">投资组合优化器</a></span
+          >
+        </button>
+      </li>
+    </ul>
+    <div class="am-tree-loader am-hide" role="alert">
+      <span class="doc-loading"></span>
+    </div>
+  </li>
+  <li class="am-tree-item" data-template="treeitem" role="treeitem">
+    <button class="am-tree-item-name">
+      <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+      <span class="am-tree-label"
+        ><a href="#策略程序架构♠">策略程序架构♠</a></span
+      >
+    </button>
+  </li>
+  <li
+    class="am-tree-branch am-tree-open"
+    data-template="treebranch"
+    role="treeitem"
+    aria-expanded="true"
+  >
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right">
+        <span class="am-sr-only">Open</span>
+      </button>
+      <button class="am-tree-branch-name">
+        <span
+          class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"
+        ></span>
+        <span class="am-tree-label"
+          ><a href="#策略API介绍">策略API介绍</a></span
+        >
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group">
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#注意事项">注意事项</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#策略设置函数">策略设置函数</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#数据获取函数">数据获取函数</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#jqlib">jqlib</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#数据处理函数">数据处理函数</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#组合优化函数">组合优化函数</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#交易函数">交易函数</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#对象♠">对象♠</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#其他函数">其他函数</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#策略组合操作">策略组合操作</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#Tick级策略专用函数">Tick 级策略专用函数</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#融资融券专用函数">融资融券专用函数</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#期货策略专用函数">期货策略专用函数</a></span
+          >
+        </button>
+      </li>
+      <li
+        class="am-tree-branch am-tree-open"
+        data-template="treebranch"
+        role="treeitem"
+        aria-expanded="true"
+      >
+        <div class="am-tree-branch-header">
+          <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right">
+            <span class="am-sr-only">Open</span>
+          </button>
+          <button class="am-tree-branch-name">
+            <span
+              class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"
+            ></span>
+            <span class="am-tree-label"
+              ><a href="#归因分析说明">归因分析说明</a></span
+            >
+          </button>
+        </div>
+        <ul class="am-tree-branch-children" role="group">
+          <li class="am-tree-item" data-template="treeitem" role="treeitem">
+            <button class="am-tree-item-name">
+              <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+              <span class="am-tree-label"
+                ><a href="#净值分析">净值分析</a></span
+              >
+            </button>
+          </li>
+          <li class="am-tree-item" data-template="treeitem" role="treeitem">
+            <button class="am-tree-item-name">
+              <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+              <span class="am-tree-label"
+                ><a href="#Brinson归因">Brinson 归因</a></span
+              >
+            </button>
+          </li>
+          <li class="am-tree-item" data-template="treeitem" role="treeitem">
+            <button class="am-tree-item-name">
+              <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+              <span class="am-tree-label"
+                ><a href="#因子分析">因子分析</a></span
+              >
+            </button>
+          </li>
+        </ul>
+        <div class="am-tree-loader am-hide" role="alert">
+          <span class="doc-loading"></span>
+        </div>
+      </li>
+    </ul>
+    <div class="am-tree-loader am-hide" role="alert">
+      <span class="doc-loading"></span>
+    </div>
+  </li>
+  <li
+    class="am-tree-branch am-tree-open"
+    data-template="treebranch"
+    role="treeitem"
+    aria-expanded="true"
+  >
+    <div class="am-tree-branch-header">
+      <button class="am-tree-icon am-tree-icon-caret am-icon-caret-right">
+        <span class="am-sr-only">Open</span>
+      </button>
+      <button class="am-tree-branch-name">
+        <span
+          class="am-tree-icon am-tree-icon-folder am-icon-minus-square-o"
+        ></span>
+        <span class="am-tree-label"><a href="#策略示例">策略示例</a></span>
+      </button>
+    </div>
+    <ul class="am-tree-branch-children" role="group">
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"><a href="#均线策略">均线策略</a></span>
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#多股票持仓示例">多股票持仓示例</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#多股票追涨策略">多股票追涨策略</a></span
+          >
+        </button>
+      </li>
+      <li class="am-tree-item" data-template="treeitem" role="treeitem">
+        <button class="am-tree-item-name">
+          <span class="am-tree-icon am-tree-icon-item am-icon-"></span>
+          <span class="am-tree-label"
+            ><a href="#万圣节效应策略">万圣节效应策略</a></span
+          >
+        </button>
+      </li>
+    </ul>
+    <div class="am-tree-loader am-hide" role="alert">
+      <span class="doc-loading"></span>
+    </div>
+  </li>
+</ul>
